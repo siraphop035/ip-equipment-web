@@ -36,4 +36,14 @@ export class EquipmentList {
       id: 7, name: 'มือถือ', category: 'มือถือ', status: 'available'
     },
   ];
+  
+  get availableCount(): number {
+    return this.equipments.filter((item) => item.status ===
+      'available').length;
+  }
+  toggle(item: Equipment): void {
+    item.status = item.status === 'available' ? 'borrowed' :
+      'available';
+  }
 }
+
