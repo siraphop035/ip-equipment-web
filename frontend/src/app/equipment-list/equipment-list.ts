@@ -33,7 +33,7 @@ export class EquipmentList {
       id: 6, name: 'โน้ตบุ๊ก', category: 'คอมพิวเตอร์', status: 'available'
     },
     {
-      id: 7, name: 'มือถือ', category: 'คอมพิวเตอร์', status: 'available'
+      id: 7, name: 'มือถือ', category: 'มือถือ', status: 'available'
     },
   ];
 }
