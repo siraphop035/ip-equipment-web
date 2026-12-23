@@ -15,7 +15,9 @@ export class EquipmentList {
       id: 1, name: 'กล้อง Canon EOS R50', category: 'กล้อง', status:
         'available'
     },
-    { id: 2, name: 'ขาตั้งกล้อง', category: 'กล้อง', status: 'borrowed' },
+    {
+      id: 2, name: 'ขาตั้งกล้อง', category: 'กล้อง', status: 'borrowed'
+    },
     {
       id: 3, name: 'โปรเจกเตอร์ Epson', category: 'นํา เสนอ', status:
         'available'
@@ -27,6 +29,11 @@ export class EquipmentList {
       id: 5, name: 'Arduino Uno Kit', category: 'อิเล็กทรอนิกส์', status:
         'borrowed'
     },
-    { id: 6, name: 'โน้ตบุ๊ก', category: 'คอมพิวเตอร์', status: 'available' },
+    {
+      id: 6, name: 'โน้ตบุ๊ก', category: 'คอมพิวเตอร์', status: 'available'
+    },
+    {
+      id: 7, name: 'มือถือ', category: 'คอมพิวเตอร์', status: 'available'
+    },
   ];
 }
